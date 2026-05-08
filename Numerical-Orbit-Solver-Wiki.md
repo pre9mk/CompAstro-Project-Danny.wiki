@@ -3,6 +3,7 @@ Welcome to the CompAstro-Project-Danny wiki!
 ### 1. Goal
 The primary objective of this code is to model and visualize the kinematic behaviors of stars within a galaxy of three components: the stellar disk, central bulge, and dark matter halo. These components are modeled with a Miyamoto-Nagai disk, Hernquist bulge, and Navarro-Frenk-White dark matter halo.
 
+
 ### 2. Code Architecture
 The code is separated into 3 primary modules and then a test file:
 
@@ -13,6 +14,7 @@ The code is separated into 3 primary modules and then a test file:
 **main.py:** The primary execution script, which handles user input/output, initializes the environment, loops the RK4 integrator over 50,000 steps, and manages plotting with 'Matplotlib'.
 
 **test.py:** Contains a testing suite, mainly for potentials.py.
+
 
 ### 3. Usage/Inputs
 When executing 'main.py', the user will first be prompted to input their desired parameters for the simulated galaxy in the following units:
@@ -34,6 +36,7 @@ Starting position on the galactic plane (kpc)
 Initial tangential velocity (km/s)
 
 Note that the code will automatically complete the conversion from km/s to kpc/Myr
+
 
 ### 4. Outputs
 The simulation produces two forms of output:
