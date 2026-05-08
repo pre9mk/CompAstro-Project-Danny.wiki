@@ -35,21 +35,23 @@ Each of the following variables takes one of these units:
 **Parameters:**
 
 
-Disk: Requires total mass 'M', scale length 'a', and scale height 'b'
+*Disk: Requires total mass 'M', scale length 'a', and scale height 'b'
 
 
-Bulge: Requires total mass 'M' and scale radius 'c'
+*Bulge: Requires total mass 'M' and scale radius 'c'
 
 
-Halo: Required total mass 'M' and scale radius 'r_s'
+*Halo: Required total mass 'M' and scale radius 'r_s'
 
 
 
 The user must then provide initial conditions, those being:
 
 
-Starting position on the galactic plane (kpc)
-Initial tangential velocity (km/s)
+*Starting position on the galactic plane (kpc)
+
+
+*Initial tangential velocity (km/s)
 
 Note that the code will automatically complete the conversion from km/s to kpc/Myr
 
