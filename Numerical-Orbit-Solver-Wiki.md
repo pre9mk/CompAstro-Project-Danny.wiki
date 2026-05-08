@@ -1,4 +1,3 @@
-```markdown
 Welcome to the CompAstro-Project-Danny wiki!
 
 1. Goal
