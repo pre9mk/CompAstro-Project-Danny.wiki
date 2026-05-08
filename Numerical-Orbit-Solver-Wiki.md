@@ -19,9 +19,15 @@ The code is separated into 3 primary modules and then a test file:
 ### 3. Usage/Inputs
 When executing 'main.py', the user will first be prompted to input their desired parameters for the simulated galaxy in the following units:
 
-Units:
+**Units:**
+
+
 Mass: Solar Masses
+
+
 Distance/Length: Kiloparsecs (kpc)
+
+
 Time: Megayears (Myr)
 
 Each of the following variables takes one of these units:
