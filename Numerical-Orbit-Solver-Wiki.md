@@ -33,11 +33,20 @@ Time: Megayears (Myr)
 Each of the following variables takes one of these units:
 
 **Parameters:**
+
+
 Disk: Requires total mass 'M', scale length 'a', and scale height 'b'
+
+
 Bulge: Requires total mass 'M' and scale radius 'c'
+
+
 Halo: Required total mass 'M' and scale radius 'r_s'
 
+
 The user must then provide initial conditions, those being:
+
+
 Starting position on the galactic plane (kpc)
 Initial tangential velocity (km/s)
 
@@ -63,9 +72,13 @@ Data Table: A data table showing the first 1000 rows of values for the given sim
 This project includes an automated testing file ('test.py') that validates the math within 'potentials.py'.
 
 Three tests are performed:
+
+
 **Miyamoto-Nagai:** Evaluates the disk potential and acceleration at x = 8 kpc and compares the output with expected values.
 
+
 **Hernquist:** Evaluates the bulge potential and acceleration within the galaxy's core (x = 1 kpc) and compares the output with expected values.
+
 
 **NFW Halo:** Evaluates the dark matter halo potential and acceleration (x = 16 kpc) and compares the output with expected values (partially to ensure infinity or null values are not returned).
 
