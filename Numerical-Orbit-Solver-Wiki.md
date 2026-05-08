@@ -69,3 +69,5 @@ First, define a new function in 'potentials.py' that returns an 'evaluate(x, y, 
 Second, initialize the new component in 'main.py' and pass it into the `total_potential([disk_pot, bulge_pot, halo_pot, **NEW_POTENTIAL**])` array. The RK4 integrator will automatically adapt to these changes without requiring modifications to the integrator's logic itself.
 
 'test.py' can also be modified and run with different default values, which will automatically verify the math within the suite itself and output a plot for review.
+
+markdown```
