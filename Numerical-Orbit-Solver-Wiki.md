@@ -35,7 +35,7 @@ Initial tangential velocity (km/s)
 
 Note that the code will automatically complete the conversion from km/s to kpc/Myr
 
-### 4. Outputs
+# 4. Outputs
 The simulation produces two forms of output:
 
 ## Visual Outputs
