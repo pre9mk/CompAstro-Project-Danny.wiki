@@ -1,9 +1,9 @@
 Welcome to the CompAstro-Project-Danny wiki!
 
-##Goal
+### 1. Goal
 The primary objective of this code is to model and visualize the kinematic behaviors of stars within a galaxy of three components: the stellar disk, central bulge, and dark matter halo. These components are modeled with a Miyamoto-Nagai disk, Hernquist bulge, and Navarro-Frenk-White dark matter halo.
 
-**Code Architecture**
+### 2. Code Architecture
 The code is separated into 3 primary modules and then a test file:
 
 *potentials.py: Contains the mathematical definitions of each component, specifically their gravitational potentials and corresponding derivatives to find acceleration. A 'total_potential' wrapper superimposes the disk, bulge, and halo into one unified gravitational field.
