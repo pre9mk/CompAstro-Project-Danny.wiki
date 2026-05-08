@@ -1,1 +1,0 @@
-Please see "Numerical Orbit Solver Wiki" for more information.
