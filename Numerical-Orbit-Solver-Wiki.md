@@ -1,10 +1,10 @@
 Welcome to the CompAstro-Project-Danny wiki!
 
-### Goal
+# Goal
 The primary objective of this code is to model and visualize the kinematic behaviors of stars within a galaxy of three components: the stellar disk, central bulge, and dark matter halo. These components are modeled with a Miyamoto-Nagai disk, Hernquist bulge, and Navarro-Frenk-White dark matter halo.
 
 
-### Code Architecture
+# Code Architecture
 The code is separated into 3 primary modules and then a test file:
 
 **potentials.py:** Contains the mathematical definitions of each component, specifically their gravitational potentials and corresponding derivatives to find acceleration. A 'total_potential' wrapper superimposes the disk, bulge, and halo into one unified gravitational field.
@@ -16,7 +16,7 @@ The code is separated into 3 primary modules and then a test file:
 **test.py:** Contains a testing suite, mainly for potentials.py.
 
 
-### Usage/Inputs
+# Usage/Inputs
 When executing 'main.py', the user will first be prompted to input their desired parameters for the simulated galaxy in the following units:
 
 **Units:**
@@ -56,22 +56,22 @@ The user must then provide initial conditions, those being:
 Note that the code will automatically complete the conversion from km/s to kpc/Myr
 
 
-### Outputs
+# Outputs
 The simulation produces two forms of output:
 
-# Visual Outputs
+### Visual Outputs
 
 **Stellar Orbit (x-y plane):** A 2D spatial plot tracking the star's movement through the galaxy. A stable orbit will typically form a continuous ring.
 
 **Energy Conservation Error:** A logarithmic plot tracking the change in energy over time (|dE| / E_0). A stable, physically accurate run should have an error margin well below 10^-4.
 
-# Text Outputs
+### Text Outputs
 
 **Data Export (.txt)**
 Data Table: A data table showing the first 1000 rows of values for the given simulation.
 
 
-### Testing
+# Testing
 This project includes an automated testing file ('test.py') that validates the math within 'potentials.py'.
 
 Three tests are performed:
@@ -88,7 +88,7 @@ Three tests are performed:
 At the end, a plot of potentials for each component will be shown (potential energy vs. distance). A stable simulation should exhibit curves remaining below y = 0 (phi is 0 at infinity and becomes more negative as one moves deeper into the well, which shows an attractive force. If a curve is positive, that would imply an anti-gravity situation.) All three curves should show an asymptotic decay to 0 without discontinuities, with the NFW halo dominating at larger radii and the Hernquist bulge exhibiting a steep gradient near x = 0, flattening out at larger distances.
 
 
-### Extensibility
+# Extensibility
 The 'total_potential' wrapper allows for easy modification or extension of individual components of the existing code. New gravitational components can be added, and any predetermined environmental variables can be changed easily.
 
 To extend the code:
