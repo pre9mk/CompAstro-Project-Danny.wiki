@@ -11,7 +11,7 @@ The code is separated into 3 primary modules and then a test file:
 
 **integrators.py:** Contains the logic for the 4th-Order Runge-Kutta (RK4) solver, which steps the state vector forward in time while conserving system energy to see how stellar orbits evolve.
 
-**main.py:** The primary execution script, which handles user input/output, initializes the environment, loops the RK4 integrator over 50,000 steps, and manages plotting with Matplotlib.
+**main.py:** The primary execution script, which handles user input/output, initializes the environment, loops the RK4 integrator over 50,000 steps, and manages plotting with 'Matplotlib'.
 
 3. Usage/Inputs
 When executing main.py, the user will first be prompted to input their desired parameters for the simulated galaxy in the following units:
