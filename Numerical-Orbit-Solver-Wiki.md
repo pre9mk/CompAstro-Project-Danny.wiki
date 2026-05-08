@@ -43,4 +43,20 @@ The simulation produces two forms of output:
 **Energy Conservation Error:** A logarithmic plot tracking the change in energy over time (|dE| / E_0). A stable, physically accurate run should have an error margin well below 10^-4.
 
 ###Data Export (.txt)
-add stuff
+**Data Table:** A data table showing the first 1000 rows of values for the given simulation.
+
+
+5. Testing
+This project includes an automated testing file (test.py) that validates the math within potentials.py.
+
+Three tests are performed:
+**Miyamoto-Nagai:** Evaluates the disk potential and acceleration at x = 8 kpc and compares the output with expected values.
+**Hernquist:** Evaluates the bulge potential and acceleration within the galaxy's core (x = 1 kpc) and compares the output with expected values.
+**NFW Halo:** Evaluates the dark matter halo potential and acceleration (x = 16 kpc) and compares the output with expected values (partially to ensure infinity or null values are not returned).
+
+6. Extensibility
+The 'total_potential' wrapper allows for easy modification or extension of individual components of the existing code. New gravitational components can be added, and any predetermined environmental variables can be changed easily.
+
+To extend the code:
+First, define a new function in potentials.py that returns an 'evaluate(x, y, z)' and 'acceleration(x, y, z)' dictionary.
+Second, initialize the new component in main.py and pass it into the `total_potential([disk_pot, bulge_pot, halo_pot, **NEW_POTENTIAL**])` array. The RK4 integrator will automatically adapt to these changes without requiring modifications to the integrator's logic itself.
