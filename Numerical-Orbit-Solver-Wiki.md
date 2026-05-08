@@ -35,16 +35,16 @@ Initial tangential velocity (km/s)
 
 Note that the code will automatically complete the conversion from km/s to kpc/Myr
 
-4. Outputs
+**Outputs**
 The simulation produces two forms of output:
 
-###Visual outputs
+*Visual outputs*
 
 *Stellar Orbit (x-y plane): A 2D spatial plot tracking the star's movement through the galaxy. A stable orbit will typically form a continuous ring.
 
 *Energy Conservation Error: A logarithmic plot tracking the change in energy over time (|dE| / E_0). A stable, physically accurate run should have an error margin well below 10^-4.
 
-###Data Export (.txt)
+*Data Export (.txt)*
 Data Table: A data table showing the first 1000 rows of values for the given simulation.
 
 
