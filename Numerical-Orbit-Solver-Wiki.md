@@ -44,6 +44,7 @@ Bulge: Requires total mass 'M' and scale radius 'c'
 Halo: Required total mass 'M' and scale radius 'r_s'
 
 
+
 The user must then provide initial conditions, those being:
 
 
