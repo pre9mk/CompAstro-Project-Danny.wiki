@@ -30,7 +30,7 @@ When executing 'main.py', the user will first be prompted to input their desired
 
 *Time: Megayears (Myr)
 
-Each of the following variables takes one of these units:
+Each of the following variables takes one of these three units (except initial velocity):
 
 ### **Parameters:**
 
