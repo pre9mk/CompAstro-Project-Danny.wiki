@@ -22,13 +22,13 @@ When executing 'main.py', the user will first be prompted to input their desired
 ### **Units:**
 
 
-Mass: Solar Masses
+*Mass: Solar Masses
 
 
-Distance/Length: Kiloparsecs (kpc)
+*Distance/Length: Kiloparsecs (kpc)
 
 
-Time: Megayears (Myr)
+*Time: Megayears (Myr)
 
 Each of the following variables takes one of these units:
 
