@@ -19,7 +19,7 @@ The code is separated into 3 primary modules and then a test file:
 # Usage/Inputs
 When executing 'main.py', the user will first be prompted to input their desired parameters for the simulated galaxy in the following units:
 
-**Units:**
+### **Units:**
 
 
 Mass: Solar Masses
@@ -32,7 +32,7 @@ Time: Megayears (Myr)
 
 Each of the following variables takes one of these units:
 
-**Parameters:**
+### **Parameters:**
 
 
 *Disk: Requires total mass 'M', scale length 'a', and scale height 'b'
