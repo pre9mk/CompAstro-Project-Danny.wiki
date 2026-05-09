@@ -22,26 +22,26 @@ When executing 'main.py', the user will first be prompted to input their desired
 ### **Units:**
 
 
-*Mass: Solar Masses
+**Mass:** Solar Masses
 
 
-*Distance/Length: Kiloparsecs (kpc)
+**Distance/Length:** Kiloparsecs (kpc)
 
 
-*Time: Megayears (Myr)
+**Time:** Megayears (Myr)
 
 Each of the following variables takes one of these three units (except initial velocity):
 
 ### **Parameters:**
 
 
-*Disk: Requires total mass 'M', scale length 'a', and scale height 'b'
+**Disk:** Requires total mass 'M', scale length 'a', and scale height 'b'
 
 
-*Bulge: Requires total mass 'M' and scale radius 'c'
+**Bulge:* Requires total mass 'M' and scale radius 'c'
 
 
-*Halo: Required total mass 'M' and scale radius 'r_s'
+**Halo:** Required total mass 'M' and scale radius 'r_s'
 
 
 
